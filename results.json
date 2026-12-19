@@ -1,0 +1,280 @@
+{
+  "env": {
+    "model": "12th Gen Intel(R) Core(TM) i7-1255U",
+    "cpus": "12",
+    "threads_per_core": "2",
+    "cores_per_socket": "6",
+    "sockets": "1",
+    "nproc": "12",
+    "ram_mb": "7761",
+    "python": "3.14.4",
+    "os": "Ubuntu 26.04.1 LTS",
+    "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  12\nOn-line CPU(s) list:                     0-11\nVendor ID:                               GenuineIntel\nModel name:                              12th Gen Intel(R) Core(TM) i7-1255U\nCPU family:                              6\nModel:                                   154\nThread(s) per core:                      2\nCore(s) per socket:                      6\nSocket(s):                               1\nStepping:                                4\nBogoMIPS:                                5222.14\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities\nVirtualization:                          VT-x\nHypervisor vendor:                       Microsoft\nVirtualization type:                     full\nL1d cache:                               288 KiB (6 instances)\nL1i cache:                               192 KiB (6 instances)\nL2 cache:                                7.5 MiB (6 instances)\nL3 cache:                                12 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-11\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Mitigation; Clear Register File\nVulnerability Retbleed:                  Mitigation; Enhanced IBRS\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n"
+  },
+  "size_rule": [
+    {
+      "n": 1200000,
+      "serial_time": 0.914417211
+    },
+    {
+      "n": 2200000,
+      "serial_time": 1.416831638000076
+    },
+    {
+      "n": 3200000,
+      "serial_time": 2.1760118160000275
+    }
+  ],
+  "n": 3200000,
+  "serial": {
+    "mode": "serial",
+    "n": 3200000,
+    "times": [
+      2.2350826049996613,
+      2.3491348990000915,
+      2.2337410250001994,
+      2.0794442000001254,
+      2.247182657999929
+    ],
+    "median": 2.2350826049996613,
+    "peak_rss_mb": 109.1875
+  },
+  "parallel": {
+    "1": {
+      "mode": "parallel",
+      "workers": 1,
+      "n": 3200000,
+      "times": [
+        2.5754438190001565,
+        2.155029474999992,
+        2.208820874000139,
+        2.268495814999824,
+        2.2399327339999218
+      ],
+      "median": 2.2399327339999218,
+      "stages_median_run": {
+        "stage1_parallel": 1.5816737000000103,
+        "merge_serial": 1.83030001608131e-05,
+        "bucket_serial": 0.15895607699985703,
+        "rank_parallel": 0.4989502920002451,
+        "total": 2.2395983720002732
+      },
+      "parent_peak_rss_mb": 118.0703125,
+      "largest_child_rss_mb": 81.4921875
+    },
+    "2": {
+      "mode": "parallel",
+      "workers": 2,
+      "n": 3200000,
+      "times": [
+        1.7550981079998564,
+        1.6647389600002498,
+        1.6690450569999484,
+        1.811525538999831,
+        1.903238513999895
+      ],
+      "median": 1.7550981079998564,
+      "stages_median_run": {
+        "stage1_parallel": 1.1971254119998775,
+        "merge_serial": 0.14411412899971765,
+        "bucket_serial": 0.16023844800020015,
+        "rank_parallel": 0.2530040370002098,
+        "total": 1.7544820260000051
+      },
+      "parent_peak_rss_mb": 129.203125,
+      "largest_child_rss_mb": 66.60546875
+    },
+    "4": {
+      "mode": "parallel",
+      "workers": 4,
+      "n": 3200000,
+      "times": [
+        1.5788216579999244,
+        1.526268338999671,
+        1.6986856600001374,
+        1.5627880619999814,
+        1.5793887150002774
+      ],
+      "median": 1.5788216579999244,
+      "stages_median_run": {
+        "stage1_parallel": 0.7387385669999276,
+        "merge_serial": 0.42914940499986187,
+        "bucket_serial": 0.17053026400026283,
+        "rank_parallel": 0.23906793399964954,
+        "total": 1.5774861699997018
+      },
+      "parent_peak_rss_mb": 128.765625,
+      "largest_child_rss_mb": 61.35546875
+    },
+    "8": {
+      "mode": "parallel",
+      "workers": 8,
+      "n": 3200000,
+      "times": [
+        2.11821722600007,
+        2.332270462999986,
+        2.0138987800000905,
+        1.982664331000251,
+        2.0210704109999824
+      ],
+      "median": 2.0210704109999824,
+      "stages_median_run": {
+        "stage1_parallel": 0.7194157549997726,
+        "merge_serial": 0.9811714020002,
+        "bucket_serial": 0.16204549199983376,
+        "rank_parallel": 0.15651623099984135,
+        "total": 2.0191488799996478
+      },
+      "parent_peak_rss_mb": 127.83203125,
+      "largest_child_rss_mb": 61.91015625
+    }
+  },
+  "diff": {
+    "p1/gpa.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p1/ranks.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p1/distribution.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p2/gpa.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p2/ranks.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p2/distribution.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p4/gpa.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p4/ranks.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p4/distribution.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p8/gpa.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p8/ranks.csv": {
+      "rc": 0,
+      "output": ""
+    },
+    "p8/distribution.csv": {
+      "rc": 0,
+      "output": ""
+    }
+  },
+  "decimal_check": "gpa.csv            MATCH (640001 lines)\nranks.csv          MATCH (640001 lines)\ndistribution.csv   MATCH (361 lines)\nDECIMAL CHECK: PASS",
+  "profile_text": "         1920064 function calls in 2.727 seconds\n\n   Ordered by: cumulative time\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.009    0.009    2.727    2.727 /home/noorulain/pdc_a4/serial.py:14(process)\n        1    1.546    1.546    1.546    1.546 /home/noorulain/pdc_a4/common.py:68(process_range)\n        1    0.407    0.407    0.770    0.770 /home/noorulain/pdc_a4/common.py:115(bucket_by_class)\n       20    0.253    0.013    0.401    0.020 /home/noorulain/pdc_a4/common.py:91(rank_class)\n  1920000    0.363    0.000    0.363    0.000 {method 'append' of 'array.array' objects}\n       20    0.148    0.007    0.148    0.007 {method 'sort' of 'list' objects}\n        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}\n       20    0.000    0.000    0.000    0.000 {built-in method builtins.len}\n\n\n",
+  "profile_rows": [
+    {
+      "ncalls": "1",
+      "tottime": 0.009,
+      "cumtime": 2.727,
+      "func": "/home/noorulain/pdc_a4/serial.py:14(process)"
+    },
+    {
+      "ncalls": "1",
+      "tottime": 1.546,
+      "cumtime": 1.546,
+      "func": "/home/noorulain/pdc_a4/common.py:68(process_range)"
+    },
+    {
+      "ncalls": "1",
+      "tottime": 0.407,
+      "cumtime": 0.77,
+      "func": "/home/noorulain/pdc_a4/common.py:115(bucket_by_class)"
+    },
+    {
+      "ncalls": "20",
+      "tottime": 0.253,
+      "cumtime": 0.401,
+      "func": "/home/noorulain/pdc_a4/common.py:91(rank_class)"
+    },
+    {
+      "ncalls": "1920000",
+      "tottime": 0.363,
+      "cumtime": 0.363,
+      "func": "{method 'append' of 'array.array' objects}"
+    },
+    {
+      "ncalls": "20",
+      "tottime": 0.148,
+      "cumtime": 0.148,
+      "func": "{method 'sort' of 'list' objects}"
+    },
+    {
+      "ncalls": "1",
+      "tottime": 0.0,
+      "cumtime": 0.0,
+      "func": "{method 'disable' of '_lsprof.Profiler' objects}"
+    },
+    {
+      "ncalls": "20",
+      "tottime": 0.0,
+      "cumtime": 0.0,
+      "func": "{built-in method builtins.len}"
+    }
+  ],
+  "memory": {
+    "serial": 104.03515625,
+    "serial_time_v_mb": 103.97265625,
+    "parallel": {
+      "1": {
+        "parent_peak_rss_mb": 125.421875,
+        "largest_child_rss_mb": 82.48046875,
+        "psutil_peak_sum_mb": 147.1328125,
+        "psutil_largest_process_mb": 82.8203125,
+        "psutil_max_processes": 2,
+        "estimate_largest_x_processes_mb": 165.640625
+      },
+      "2": {
+        "parent_peak_rss_mb": 129.59375,
+        "largest_child_rss_mb": 62.8203125,
+        "psutil_peak_sum_mb": 190.19921875,
+        "psutil_largest_process_mb": 83.75390625,
+        "psutil_max_processes": 3,
+        "estimate_largest_x_processes_mb": 251.26171875
+      },
+      "4": {
+        "parent_peak_rss_mb": 127.51171875,
+        "largest_child_rss_mb": 62.5859375,
+        "psutil_peak_sum_mb": 300.69140625,
+        "psutil_largest_process_mb": 95.28125,
+        "psutil_max_processes": 5,
+        "estimate_largest_x_processes_mb": 476.40625
+      },
+      "8": {
+        "parent_peak_rss_mb": 129.7265625,
+        "largest_child_rss_mb": 61.94140625,
+        "psutil_peak_sum_mb": 548.1796875,
+        "psutil_largest_process_mb": 117.03125,
+        "psutil_max_processes": 9,
+        "estimate_largest_x_processes_mb": 1053.28125
+      }
+    }
+  },
+  "locks": {
+    "records": 300000,
+    "workers": 4,
+    "t_lock": 1.2264908100000866,
+    "t_private": 0.029543627000293782,
+    "slowdown": 41.51456454510106,
+    "same_counts": true
+  }
+}
